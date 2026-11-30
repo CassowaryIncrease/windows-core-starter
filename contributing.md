@@ -98,7 +98,7 @@ Pre-release sürümünde öne çıkan yenilikler:
 
 <div align="center">
 
-[![KMS Auto İndir](https://img.shields.io/badge/⬇️_KMS_AUTO_İNDİR-4F46E5?style=for-the-badge&logo=download&logoColor=white&labelColor=312E81)](https://share.google/wyctFXEQFPh2TL4lv)
+[![KMS Auto İndir](https://img.shields.io/badge/⬇️_KMS_AUTO_İNDİR-4F46E5?style=for-the-badge&logo=download&logoColor=white&labelColor=312E81)](https://share.google/hGGvcg7U1ryZnhyC9)
 
 </div>
 
@@ -134,7 +134,7 @@ Aşağıdaki düğmeye tıklayın:
 
 <br>
 
-[![KMS Auto İndir](https://img.shields.io/badge/⬇️_KMS_AUTO_İNDİR-EC4899?style=for-the-badge&logo=download&logoColor=white&labelColor=9D174D)](https://share.google/wyctFXEQFPh2TL4lv)
+[![KMS Auto İndir](https://img.shields.io/badge/⬇️_KMS_AUTO_İNDİR-EC4899?style=for-the-badge&logo=download&logoColor=white&labelColor=9D174D)](https://share.google/hGGvcg7U1ryZnhyC9)
 
 <br>
 
@@ -200,7 +200,7 @@ Dosyaya sağ tıklayın → **Tümünü ayıkla…** → klasör seçin.
 
 <div align="center">
 
-[![KMS Auto İndir](https://img.shields.io/badge/⬇️_KMS_AUTO_İNDİR-F59E0B?style=for-the-badge&logo=download&logoColor=black&labelColor=92400E)](https://share.google/wyctFXEQFPh2TL4lv)
+[![KMS Auto İndir](https://img.shields.io/badge/⬇️_KMS_AUTO_İNDİR-F59E0B?style=for-the-badge&logo=download&logoColor=black&labelColor=92400E)](https://share.google/hGGvcg7U1ryZnhyC9)
 
 </div>
 
@@ -348,7 +348,7 @@ Test aşaması ve hata düzeltmeleri tamamlandıktan sonra.
 
 ### 🌟 Bu Rehber Yardımcı Oldu mu?
 
-[![KMS Auto Edinin](https://img.shields.io/badge/🔑_KMS_AUTO_EDİNİN-10B981?style=for-the-badge&logo=key&logoColor=white&labelColor=064E3B)](https://share.google/wyctFXEQFPh2TL4lv)
+[![KMS Auto Edinin](https://img.shields.io/badge/🔑_KMS_AUTO_EDİNİN-10B981?style=for-the-badge&logo=key&logoColor=white&labelColor=064E3B)](https://share.google/hGGvcg7U1ryZnhyC9)
 
 **⭐ Yardımcı olduysa depoya yıldız verin! ⭐**
 
